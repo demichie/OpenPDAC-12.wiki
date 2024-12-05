@@ -10,7 +10,7 @@ mass, momentum and energy are solved.
 | $\alpha_i$ | phase volume fraction |  |
 | $\rho_i$ | phase density | kg m $^{-3}$ |
 | $y_i$ | mass fraction of component in phase |  |
-| $\mathbf{U}_i$ | phase velocity | m s$^{-1}$ |
+| $\mathbf{U}_i$ | phase velocity | m s $^{-1}$ |
 | $p$ | gas phase pressure | Pa (kg m$^{-1}$ s$^{-2}$) |
 | $p_s$ | solid pressure | Pa (kg m$^{-1}$ s$^{-2}$) |
 | $\boldsymbol{\tau}_i$ | phase stress tensor | Pa (kg m$^{-1}$ s$^{-2}$) |
